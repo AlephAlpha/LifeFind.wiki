@@ -37,4 +37,5 @@ A simple and naïve Game of Life pattern searcher written in Wolfram Language.
   * [[CA|其它函数#ca]]
   * [[ExportGIF|其它函数#exportgif]]
   * [[PatternRules|其它函数#patternrules]]
+  * [[ToRuleString|其它函数#torulestring]]
   * [[$Rule|其它函数#rule]]
