@@ -16,6 +16,7 @@ A simple and naïve Game of Life pattern searcher written in Wolfram Language.
   * [["Rule"|搜索图样#rule]]
   * [["Symmetry"|搜索图样#symmetry]]
   * [["Agar"|搜索图样#agar]]
+  * [["Changing"|搜索图样#changing]]
   * [["Periodic"|搜索图样#periodic]]
   * [["RandomArray"|搜索图样#randomarray]]
   * [["KnownCells"|搜索图样#knowncells]]
