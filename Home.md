@@ -12,7 +12,7 @@ A simple and naïve Game of Life pattern searcher written in Wolfram Language.
 * __[[下载与安装]]__
 * __[[搜索图样]]__
 
-  用来搜索图样的 `LifeFind` 函数支持以下选项：
+  用来搜索图样的 `SearchPattern` 和 `LifeFind` 两个函数支持以下选项：
   * [["Rule"|搜索图样#rule]]
   * [["Symmetry"|搜索图样#symmetry]]
   * [["Agar"|搜索图样#agar]]
@@ -20,6 +20,10 @@ A simple and naïve Game of Life pattern searcher written in Wolfram Language.
   * [["RandomArray"|搜索图样#randomarray]]
   * [["KnownCells"|搜索图样#knowncells]]
   * [["OtherConditions"|搜索图样#otherconditions]]
+* __[[搜索图样与规则]]__
+
+  用来搜索图样与规则的 `SearchPatternAndRule` 和 `LifeFind` 两个函数，除了 `SearchPattern` 支持的选项之外，还支持一下选项：
+  * 待补充
 * __[[其它函数]]__
 
   除了 `LifeFind`，包里还有别的一些函数：
