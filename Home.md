@@ -23,8 +23,11 @@ A simple and naïve Game of Life pattern searcher written in Wolfram Language.
   * [["OtherConditions"|搜索图样#otherconditions]]
 * __[[搜索图样与规则]]__
 
-  用来搜索图样与规则的 `SearchPatternAndRule` 和 `LifeFind` 两个函数，除了 `SearchPattern` 支持的选项之外，还支持一下选项：
-  * 待补充
+  用来搜索图样与规则的 `SearchPatternAndRule` 和 `LifeFind` 两个函数，除了 `SearchPattern` 支持的选项之外，还支持以下选项：
+  * [["Hexagonal"|搜索图样与规则#hexagonal]]
+  * [["Totalistic"|搜索图样与规则#totalistic]]
+  * [["Generations"|搜索图样与规则#generations]]
+  * [["KnownRules"|搜索图样与规则#knownrules]]
 * __[[其它函数]]__
 
   除了 `LifeFind`，包里还有别的一些函数：
