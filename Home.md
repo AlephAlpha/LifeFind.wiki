@@ -42,3 +42,4 @@ A simple and naïve Game of Life pattern searcher written in Wolfram Language.
   * [[PatternRules|其它函数#patternrules]]
   * [[ToRuleString|其它函数#torulestring]]
   * [[$Rule|其它函数#rule]]
+* __[[范例]]__（多图杀猫）
