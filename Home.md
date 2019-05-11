@@ -42,4 +42,4 @@ A simple and naïve Game of Life pattern searcher written in Wolfram Language.
   * [[PatternRules|其它函数#patternrules]]
   * [[ToRuleString|其它函数#torulestring]]
   * [[$Rule|其它函数#rule]]
-* [范例](https://alephalpha.github.io/2019/03/04/%E7%94%A8-Mathematica-%E6%90%9C%E7%B4%A2%E7%94%9F%E5%91%BD%E6%B8%B8%E6%88%8F%E4%B8%AD%E7%9A%84%E9%9D%99%E7%89%A9%EF%BC%88%E4%B8%89%EF%BC%89/)
+* [范例](https://alephalpha.github.io/posts/18a3d91c/)
