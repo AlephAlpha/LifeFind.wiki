@@ -39,6 +39,7 @@ A simple and naïve Game of Life pattern searcher written in Wolfram Language.
   * [[Predecessor|其它函数#predecessor]]
   * [[CA|其它函数#ca]]
   * [[ExportGIF|其它函数#exportgif]]
+  * [[ExportSpaceshipGIF|其它函数#exportspaceshipgif]]
   * [[PatternRules|其它函数#patternrules]]
   * [[ToRuleString|其它函数#torulestring]]
   * [[$Rule|其它函数#rule]]
